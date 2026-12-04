@@ -44,3 +44,7 @@ C:\Users\EVO\OneDrive\Desktop\MedicalApiClean\obj\Debug\net11.0\refint\MedicalAp
 C:\Users\EVO\OneDrive\Desktop\MedicalApiClean\obj\Debug\net11.0\MedicalApiClean.pdb
 C:\Users\EVO\OneDrive\Desktop\MedicalApiClean\obj\Debug\net11.0\MedicalApiClean.genruntimeconfig.cache
 C:\Users\EVO\OneDrive\Desktop\MedicalApiClean\obj\Debug\net11.0\ref\MedicalApiClean.dll
+C:\Users\EVO\OneDrive\Desktop\MedicalApiClean\obj\Debug\net11.0\MedicalApiClean.sourcelink.json
+C:\Users\EVO\OneDrive\Desktop\MedicalApiClean\bin\Debug\net11.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\EVO\OneDrive\Desktop\MedicalApiClean\bin\Debug\net11.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\EVO\OneDrive\Desktop\MedicalApiClean\bin\Debug\net11.0\Swashbuckle.AspNetCore.SwaggerUI.dll
