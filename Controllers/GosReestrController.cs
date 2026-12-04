@@ -25,6 +25,10 @@ public class GosReestrController : ControllerBase
             return BadRequest(new { message = "ПИН должен состоять ровно из 14 цифр" });
         }
 
+        // =====================================================================
+        // ВРЕМЕННО ЗАКОММЕНТИРОВАНО ДЛЯ ШАГА 5 (Чтобы увидеть падение в Production)
+        // =====================================================================
+        
         try
         {
             // 2. Если ПИН правильный, идем в Госреестр
@@ -35,9 +39,10 @@ public class GosReestrController : ControllerBase
             }
             return Ok(citizen);
         }
-        catch (GosReestrUnavailableException ex)
+        catch (GosReestrUnavailableException )
         {
-            return StatusCode(503, new { message = ex.Message });
+            // 3. Возвращаем 503 с понятным текстом (как просили в задании)
+            return StatusCode(503, "Госреестр временно недоступен. Попробуйте через минуту или введите данные вручную");
         }
     }
 }
