@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "n9xdbf7zzKI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\EVO\\OneDrive\\Desktop\\MedicalApiClean\\MedicalApiClean.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\EVO\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\EVO\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}

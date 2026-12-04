@@ -1,0 +1,11 @@
+@MedicalApiClean_HostAddress = http://localhost:5224
+
+GET {{MedicalApiClean_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{MedicalApiClean_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
