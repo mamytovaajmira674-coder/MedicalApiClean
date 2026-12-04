@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MedicalApiClean")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+88f2c5f8ad9861cce43f5ee85f5a778bf9accd47")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd48ff9db754a03993560334fdec8bf2bc257a8a")]
 [assembly: System.Reflection.AssemblyProductAttribute("MedicalApiClean")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MedicalApiClean")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
